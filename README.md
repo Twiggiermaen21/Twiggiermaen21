@@ -1,7 +1,7 @@
-# Hello World! 👋 
-### Hi, I'm Kacper — a QA Automation Engineer & Software Engineer with a degree in Computer Science.
-I combine a strong background in web application development with automated UI, API, and end-to-end testing to build reliable, high-quality software.
+# Hi, I'm Kacper 👋
+### QA Automation & Software Engineer
 
+I build web applications and make sure they don't break — bridging full-stack development with automated UI, API, and end-to-end testing.
 ---
 
 
